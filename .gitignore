@@ -1,0 +1,11 @@
+.DS_Store
+.abacus.donotdelete
+.venv/
+__pycache__/
+*.pyc
+
+logs/
+models/
+reports/
+
+.streamlit/
